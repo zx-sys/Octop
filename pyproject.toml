@@ -216,6 +216,12 @@ disable_error_code = ["attr-defined"]
 module = "octop.infra.utils.subprocess_io_win"
 disable_error_code = ["attr-defined"]
 
+[tool.uv.sources]
+octop-harness = { git = "https://github.com/zx-sys/octop-harness", rev = "babbe2f6ae561a49314e8929995f49ec5df17363" }
+octop-gateway = { git = "https://github.com/zx-sys/octop-gateway", rev = "4c69dc3b52f28ec7ad6af9c3a15a9473458ea36c" }
+octop-memory = { git = "https://github.com/zx-sys/octop-memory", rev = "c073e2dd8aea7fcc812ed9841af1a7eeac1be5a2" }
+octop-browser = { git = "https://github.com/zx-sys/octop-browser", rev = "8713a272fb25c508b283e6150cf040e177a0bc10" }
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 asyncio_mode = "auto"
