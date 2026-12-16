@@ -183,6 +183,8 @@ export default defineConfig(({ mode }) => {
           "logo_vertical_white.svg",
           "logo_horizontal_dark.png",
           "logo_horizontal_white.png",
+          "logo_mark.svg",
+          "favico.svg",
           "pwa-192.png",
           "pwa-512.png",
           "apple-touch-icon.png",
