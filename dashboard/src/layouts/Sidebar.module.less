@@ -353,14 +353,14 @@
   transform: translateX(2px);
 }
 
-/* Version badges shrink before the wordmark does. */
+/* Version badges keep their full width; the wordmark shrinks instead. */
 .brandMeta {
   display: flex;
   align-items: center;
   gap: 4px;
   min-width: 0;
   overflow: hidden;
-  flex: 1 1 auto;
+  flex: 0 0 auto;
 }
 
 /* Logo, version, then the fold control against the rail's right edge. */

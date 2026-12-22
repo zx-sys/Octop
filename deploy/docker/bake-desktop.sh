@@ -33,7 +33,9 @@ else
 fi
 # Computer use runtime: experts operate this desktop from chat. Same pinned
 # release as the desktop app bundle (desktop/portable/bundle_open_computer_use.py).
-npm install -g --no-audit --no-fund ${NPM_REGISTRY:+--registry "$NPM_REGISTRY"} \
+# Default to npmjs: npmmirror lags brand-new releases and ETARGETs this pin.
+npm install -g --no-audit --no-fund \
+    --registry "${OPEN_COMPUTER_USE_NPM_REGISTRY:-https://registry.npmjs.org}" \
     open-computer-use@1.1.7
 open-computer-use version
 npm cache clean --force >/dev/null 2>&1 || true

@@ -572,13 +572,14 @@ export default function Sidebar({
           height: isRailCollapsed ? 26 : isMobile ? 38 : 36,
           width: "auto",
           maxWidth: isRailCollapsed ? 36 : isMobile ? 190 : 160,
+          minWidth: 0,
           objectFit: "contain",
           display: "block",
-          flexShrink: 0,
+          flexShrink: 1,
         }}
       />
       {!isRailCollapsed && !isMobile && (
-        /* Let the version badges shrink without squeezing the wordmark. */
+        /* Badges keep their full width; the wordmark yields space instead. */
         <div className={styles.brandMeta}>
           <CurrentVersionBadge isMobile={isMobile} />
         </div>
